@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact</title>
+</head>
+<body>
+  <h1>Contact us</h1>
+
+  <!-- Point action at FormRelay and add your access key. That's the whole integration. -->
+  <form action="https://www.useformrelay.com/submit" method="POST">
+    <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY">
+
+    <!-- Honeypot: hidden from people, bots fill it and get silently dropped -->
+    <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+
+    <!-- Optional: where to send the visitor after they submit -->
+    <input type="hidden" name="redirect" value="https://yoursite.com/thanks">
+
+    <label>Name <input type="text" name="name" required></label>
+    <label>Email <input type="email" name="email" required></label>
+    <label>Message <textarea name="message"></textarea></label>
+    <button type="submit">Send message</button>
+  </form>
+</body>
+</html>
